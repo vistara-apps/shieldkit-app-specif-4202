@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    border-color: hsl(240, 4%, 16%);
+  }
+  
+  body {
+    background-color: hsl(240, 10%, 4%);
+    color: hsl(0, 0%, 98%);
+    font-family: system-ui, -apple-system, sans-serif;
+  }
+}
+
+@layer components {
+  .shield-card {
+    background: hsl(240, 6%, 10%);
+    border: 1px solid hsl(240, 4%, 16%);
+    box-shadow: 0 8px 32px hsla(240, 10%, 2%, 0.5);
+  }
+  
+  .shield-card-danger {
+    background: hsl(0, 84%, 10%);
+    border-color: hsl(0, 84%, 60%);
+    box-shadow: 0 0 24px hsla(0, 84%, 60%, 0.2);
+  }
+  
+  .shield-card-success {
+    background: hsla(142, 76%, 36%, 0.1);
+    border-color: hsl(142, 76%, 36%);
+    box-shadow: 0 0 24px hsla(142, 76%, 36%, 0.3);
+  }
+  
+  .cyber-grid {
+    background-image: 
+      linear-gradient(rgba(142, 76, 36, 0.1) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(142, 76, 36, 0.1) 1px, transparent 1px);
+    background-size: 20px 20px;
+  }
+}
